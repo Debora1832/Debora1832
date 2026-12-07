@@ -15,7 +15,7 @@ Fundadora da Andon Sigma, em Curitiba: sites, landing pages e lojas virtuais; au
 
 ## 📌 Projetos em destaque
 
-- [SPI — Sistema de Gestão](https://github.com/Debora1832/SPI---Sistema-de-gest-o) — gestão de não conformidades, 8D e custos de qualidade
+- [SPI — Sistema de Gestão](https://spi---sistema-de-gest-o.pages.dev) — gestão de não conformidades, 8D e custos de qualidade
 - [Sprint 5 — Dashboard de vendas de carros](https://github.com/Debora1832/Sprint-5-Projeto) — dashboard em Python
 
 ## 🎓 Formação
